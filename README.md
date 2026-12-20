@@ -21,7 +21,7 @@ Uso restrito aos puzzles (como no projeto original).
    python puzzle_amd.py --list
    ```
 
-> Não use WSL: o WSL não expõe OpenCL de placas AMD Polaris. Rode direto no Windows (cmd/PowerShell).
+> Não use WSL:No caso das placas de víedo AMD o WSL não expõe OpenCL de placas AMD Polaris. Rode direto no Windows (cmd/PowerShell).
 > Não é preciso compilador, Go, nem CUDA.
 
 ## Uso
@@ -89,5 +89,5 @@ O kernel (`secp256k1.cl`) é gerado: edite `secp256k1.cl.in` e rode
 Validado com OpenCL na CPU (pocl) contra uma implementação de referência em Python: hash160 de chaves fixas e
 aleatórias; **cobertura** (cada chave do grupo, incluindo ±`GRP_HALF`, é achada, e rodadas consecutivas se emendam
 sem buracos nem sobreposição); estado persistente entre lançamentos; e a busca completa achando a chave conhecida
-do puzzle #20 com os dados do repositório. **Não pude testar em uma placa AMD real**, então a velocidade na RX 580 e
-a compilação pelo driver AMD precisam ser conferidas por você (`--selftest` e `--bench`).
+do puzzle #20 com os dados do repositório.A velocidade na RX 580 e a compilação pelo driver AMD precisam ser conferidas por você
+(`--selftest` e `--bench`).
