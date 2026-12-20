@@ -1,6 +1,6 @@
 # cacagpu para OpenCL (AMD RX 580)
 
-Porte do [lmajowka/cacagpu](https://github.com/lmajowka/cacagpu) (Go + CUDA) para **OpenCL + Python**, para rodar
+Adaptado do repositório do mestre caçatal [lmajowka/cacagpu](https://github.com/lmajowka/cacagpu) (Go + CUDA) para **OpenCL + Python**, para rodar
 nativamente no Windows em GPUs AMD. Mesmo algoritmo do original: walks aleatórios, grupo de 513 chaves por rodada,
 **uma** inversão em lote por rodada, simetria ±, comparação direta do hash160.
 Uso restrito aos puzzles (como no projeto original).
