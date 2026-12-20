@@ -27,6 +27,9 @@ Uso restrito aos puzzles (como no projeto original).
 ## Uso
 
 ```
+
+Entre na pasta cacagpu-opencl com o comando cd  cagpu-opencl:
+
 python puzzle_amd.py --selftest          # valida o kernel compilado na SUA GPU contra a CPU
 python puzzle_amd.py --wallet 71 --bench # mede Mkeys/s por 60 s, sem procurar
 python puzzle_amd.py --wallet 71         # procura (sem --wallet ele pergunta o número, como o original)
