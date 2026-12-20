@@ -1,0 +1,25 @@
+*Instale opencl
+*O host agora é Python com pyopencl, então no Windows basta pip install pyopencl numpy, sem Go nem compilador. Não use WSL: ele não expõe OpenCL de placas AMD Polaris.
+==================================================================================================================================
+Pronto, a nova versão está no cacagpu-opencl.zip. Agora você escolhe se os pontos iniciais são sorteados ou indicados por você.
+
+Se rodar sem opções, o programa pergunta: Sortear os pontos iniciais aleatoriamente? [S/n]. Respondendo n, ele pede a chave inicial e a final (Enter usa os limites do puzzle). Também dá para passar direto:
+
+python puzzle_amd.py --wallet 71 --random                       # sorteio, sem perguntar
+python puzzle_amd.py --wallet 71 --start 5A0000000000000000     # a partir daí até o fim da faixa
+python puzzle_amd.py --wallet 71 --start 400000000000000000 --end 4000FFFFFFFFFFFFFF
+
+python puzzle_amd.py --wallet 71    #  perguntar se vai querer range ou não
+
+Como funciona o modo manual:
+
+Divisão do trecho: o trecho [start, end] é dividido em partes iguais, uma por walk, e cada walk varre a sua parte por inteiro, sem buracos.
+Fim da varredura: ao terminar, ele avisa que o trecho acabou sem achar a chave, e mostra a % concluída no progresso.
+Margem além do fim: ele pode verificar umas poucas chaves além do --end, nunca aquém.
+Faixa do puzzle: --start e --end precisam estar dentro da faixa do puzzle.
+
+
+=================================================
+
+
+Está ótimo! Pode atualizar a tela agora a cada 10 segundos ao invés de 1s como está? E também criar um checkpoint neste mesmos 10s salvando sempre em checkpoint.txt, mas só se eu colocar --checkpoint no comando. Exemplo: python puzzle_amd.py --wallet 71 --checkpoint ?
