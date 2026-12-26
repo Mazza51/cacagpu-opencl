@@ -21,5 +21,5 @@ Faixa do puzzle: --start e --end precisam estar dentro da faixa do puzzle.
 
 =================================================
 
-
-Está ótimo! Pode atualizar a tela agora a cada 10 segundos ao invés de 1s como está? E também criar um checkpoint neste mesmos 10s salvando sempre em checkpoint.txt, mas só se eu colocar --checkpoint no comando. Exemplo: python puzzle_amd.py --wallet 71 --checkpoint ?
+Próxima versão:
+Atualiza a tela agora a cada 10 segundos ao invés de 1s como está? E também criar um checkpoint neste mesmos 10s salvando sempre em checkpoint.txt, mas só se eu colocar --checkpoint no comando. Exemplo: python puzzle_amd.py --wallet 71 --checkpoint
